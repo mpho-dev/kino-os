@@ -1,0 +1,6 @@
+{
+  "name": "Kino OS — Agentic Feature Phone OS",
+  "description": "A Material Design 3 concept OS for compact feature phones featuring an AI agent for voice, button, and multi-app workflow orchestration, speech-to-text, T9 and keyboard input, and scheduled dark mode.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
